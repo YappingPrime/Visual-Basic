@@ -1,0 +1,15 @@
+C:\Users\Furkan\source\repos\oefening2\obj\Debug\net10.0\oefening2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Furkan\source\repos\oefening2\obj\Debug\net10.0\oefening2.AssemblyInfoInputs.cache
+C:\Users\Furkan\source\repos\oefening2\obj\Debug\net10.0\oefening2.AssemblyInfo.vb
+C:\Users\Furkan\source\repos\oefening2\obj\Debug\net10.0\oefening2.vbproj.CoreCompileInputs.cache
+C:\Users\Furkan\source\repos\oefening2\bin\Debug\net10.0\oefening2.exe
+C:\Users\Furkan\source\repos\oefening2\bin\Debug\net10.0\oefening2.deps.json
+C:\Users\Furkan\source\repos\oefening2\bin\Debug\net10.0\oefening2.runtimeconfig.json
+C:\Users\Furkan\source\repos\oefening2\bin\Debug\net10.0\oefening2.dll
+C:\Users\Furkan\source\repos\oefening2\bin\Debug\net10.0\oefening2.pdb
+C:\Users\Furkan\source\repos\oefening2\obj\Debug\net10.0\oefening2.dll
+C:\Users\Furkan\source\repos\oefening2\obj\Debug\net10.0\refint\oefening2.dll
+C:\Users\Furkan\source\repos\oefening2\obj\Debug\net10.0\oefening2.pdb
+C:\Users\Furkan\source\repos\oefening2\obj\Debug\net10.0\oefening2.genruntimeconfig.cache
+C:\Users\Furkan\source\repos\oefening2\obj\Debug\net10.0\ref\oefening2.dll
+C:\Users\Furkan\source\repos\oefening2\obj\Debug\net10.0\oefening2.vbproj.Up2Date

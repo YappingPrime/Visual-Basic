@@ -1,0 +1,16 @@
+C:\Users\Furkan\Visual-Basic\Radio\bin\Debug\net10.0\Radio.exe
+C:\Users\Furkan\Visual-Basic\Radio\bin\Debug\net10.0\Radio.deps.json
+C:\Users\Furkan\Visual-Basic\Radio\bin\Debug\net10.0\Radio.runtimeconfig.json
+C:\Users\Furkan\Visual-Basic\Radio\bin\Debug\net10.0\Radio.dll
+C:\Users\Furkan\Visual-Basic\Radio\bin\Debug\net10.0\Radio.pdb
+C:\Users\Furkan\Visual-Basic\Radio\obj\Debug\net10.0\Radio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Furkan\Visual-Basic\Radio\obj\Debug\net10.0\Radio.AssemblyInfoInputs.cache
+C:\Users\Furkan\Visual-Basic\Radio\obj\Debug\net10.0\Radio.AssemblyInfo.vb
+C:\Users\Furkan\Visual-Basic\Radio\obj\Debug\net10.0\Radio.vbproj.CoreCompileInputs.cache
+C:\Users\Furkan\Visual-Basic\Radio\obj\Debug\net10.0\Radio.sourcelink.json
+C:\Users\Furkan\Visual-Basic\Radio\obj\Debug\net10.0\Radio.dll
+C:\Users\Furkan\Visual-Basic\Radio\obj\Debug\net10.0\refint\Radio.dll
+C:\Users\Furkan\Visual-Basic\Radio\obj\Debug\net10.0\Radio.pdb
+C:\Users\Furkan\Visual-Basic\Radio\obj\Debug\net10.0\Radio.genruntimeconfig.cache
+C:\Users\Furkan\Visual-Basic\Radio\obj\Debug\net10.0\ref\Radio.dll
+C:\Users\Furkan\Visual-Basic\Radio\obj\Debug\net10.0\Radio.vbproj.Up2Date
